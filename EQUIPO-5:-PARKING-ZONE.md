@@ -3,7 +3,7 @@ TÍTULO DEL PROYECTO
 **PARKING ZONE**
   ##
 DIAGRAMA DE PESCADO
-![Diagrama de pescado](https://www.juanperezu.com/FBM11/05/diagrama05.jpg)
+![Diagrama](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Espina%20de%20pescado.jpg)
 ##
 DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
 ##
