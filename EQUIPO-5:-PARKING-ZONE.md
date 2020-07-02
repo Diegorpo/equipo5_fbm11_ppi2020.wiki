@@ -24,7 +24,7 @@ DESCRIPCIÓN DE LOS INTERESADOS
 ##
 VISIÓN DEL PRODUCTO
 
-![visión](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Vision.png)
+![visión](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Vision%20buena.png)
 
 ##
 VALIDACIÓN CON USUARIOS
