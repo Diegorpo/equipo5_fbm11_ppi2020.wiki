@@ -17,6 +17,12 @@ IDENTIFICACIÓN DE LOS INTERESADOS
 
 ![interesados](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/interesados.png)
 ##
+DESCRIPCIÓN DE LOS INTERESADOS
+
+![1](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/3.png)
+![2](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/2.png)
+![3](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/1.png)
+##
 VISIÓN DEL PRODUCTO
 
 ![visión](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Vision.png)
