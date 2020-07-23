@@ -1,3 +1,6 @@
+**Cuadrante 1**
+##
+
 TÍTULO DEL PROYECTO
 
 **PARKING ZONE**
@@ -31,3 +34,22 @@ VALIDACIÓN CON USUARIOS
 
 ![validacion](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/validaciones.png)
 ##
+**Cuadrante 2**
+##
+HISTORIAS DE USUARIOS
+##
+CRITERIOS DE ACEPTACIÓN
+##
+MAPA DE HISTORIAS DE USUARIO
+##
+PROTOTIPO DE BAJA FIDELIDAD
+##
+VALIDACIONES CON USUARIOS
+##
+CUADRO DE OBJETOS CON METODOLOGÍA OOUX
+##
+FLUJO DE TAREAS
+##
+PROTOTIPO DE ALTA FIDELIDAD
+##
+
