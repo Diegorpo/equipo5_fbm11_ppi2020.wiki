@@ -42,7 +42,7 @@ HISTORIAS DE USUARIOS
 ##
 CRITERIOS DE ACEPTACIÓN
 
-
+![criterios](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/criterios%20de%20aceptaci%C3%B3n.png)
 ##
 MAPA DE HISTORIAS DE USUARIO
 ##
@@ -51,6 +51,8 @@ PROTOTIPO DE BAJA FIDELIDAD
 VALIDACIONES CON USUARIOS
 ##
 CUADRO DE OBJETOS CON METODOLOGÍA OOUX
+
+
 ##
 FLUJO DE TAREAS
 ##
