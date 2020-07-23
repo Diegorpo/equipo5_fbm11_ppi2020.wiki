@@ -52,7 +52,7 @@ VALIDACIONES CON USUARIOS
 ##
 CUADRO DE OBJETOS CON METODOLOGÍA OOUX
 
-
+![ooux](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/mapa.png)
 ##
 FLUJO DE TAREAS
 ##
