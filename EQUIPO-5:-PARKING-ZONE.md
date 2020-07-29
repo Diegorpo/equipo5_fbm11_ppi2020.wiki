@@ -49,6 +49,8 @@ MAPA DE HISTORIAS DE USUARIO
 ![mapa](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/mapa%20usuario.png)
 ##
 PROTOTIPO DE BAJA FIDELIDAD
+
+![prototipo1](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/baja%20fidelidad.png)
 ##
 VALIDACIONES CON USUARIOS
 ##
@@ -61,8 +63,5 @@ FLUJO DE TAREAS
 ![flujo de tareas](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/flujo%20de%20tareas.png)
 ##
 PROTOTIPO DE ALTA FIDELIDAD
-##
-FIN
-**Acá terminamos**
 ##
 
