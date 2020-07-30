@@ -53,6 +53,8 @@ PROTOTIPO DE BAJA FIDELIDAD
 ![prototipo1](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/baja%20fidelidad.png)
 ##
 VALIDACIONES CON USUARIOS
+
+![validación](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/validaciones%202.png)
 ##
 CUADRO DE OBJETOS CON METODOLOGÍA OOUX
 
