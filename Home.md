@@ -36,13 +36,9 @@ VALIDACIÓN CON USUARIOS
 ##
 **Cuadrante 2**
 ##
-HISTORIAS DE USUARIOS
+HISTORIAS DE USUARIOS Y CRITERIOS DE USUARIOS
 
-![usuarios](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/historia%20de%20usuarios.png)
-##
-CRITERIOS DE ACEPTACIÓN
 
-![criterios](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/criterios%20de%20aceptaci%C3%B3n.png)
 ##
 MAPA DE HISTORIAS DE USUARIO
 
