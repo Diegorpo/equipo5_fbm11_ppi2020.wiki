@@ -42,7 +42,7 @@ HISTORIAS DE USUARIOS Y CRITERIOS DE USUARIOS
 ##
 MAPA DE HISTORIAS DE USUARIO
 
-![mapa](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/mapa%20usuario.png)
+![](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/mapa%20usuario.png)
 ##
 PROTOTIPO DE BAJA FIDELIDAD
 
