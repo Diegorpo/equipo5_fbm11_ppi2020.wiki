@@ -62,6 +62,6 @@ FLUJO DE TAREAS
 ##
 PROTOTIPO DE ALTA FIDELIDAD
 
-![altafidelidad](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/ALTAFIDELIDAD.png)
+https://marvelapp.com/prototype/5010631/screen/71913858
 ##
 
