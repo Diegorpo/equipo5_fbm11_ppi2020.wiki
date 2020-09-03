@@ -61,7 +61,8 @@ FLUJO DE TAREAS
 ![flujo de tareas](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/flujo%20de%20tareas.png)
 ##
 PROTOTIPO DE ALTA FIDELIDAD
-
-https://marvelapp.com/prototype/5010631/screen/71913858
+</strong>
+<br/><br/>
+<a href="https://marvelapp.com/prototype/5010631/screen/71913858" target="_blank">Prototipo de Alta Fielidad </a>
 ##
 
