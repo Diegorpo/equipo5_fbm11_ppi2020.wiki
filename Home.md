@@ -65,4 +65,5 @@ FLUJO DE TAREAS
 <a href="https://marvelapp.com/prototype/5010631/screen/71913858" target="_blank"> Prototipo de Alta fidelidad </a>
 
 ##
-
+MODELO ENTIDAD-RELACIÓN
+![](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/ppppppppppppppppppppppppppppp.png)
