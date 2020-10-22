@@ -7,7 +7,7 @@ TÍTULO DEL PROYECTO
   ##
 DIAGRAMA DE PESCADO
 
-![Diagrama](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Espina%20de%20pescado.jpg)
+![Diagrama](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Imagen/Espina%20de%20pescado.jpg)
 ##
 DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
 
