@@ -1,1 +1,1 @@
-https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Imagen/Modelo.png
+![](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Imagen/Modelo.png)
