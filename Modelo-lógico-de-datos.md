@@ -1,1 +1,1 @@
-#
+![modelologico](https://github.com/Diegorpo/equipo5_fbm11_ppi2020/blob/master/Imagen/modelo%20logico%20de%20datos.png)
